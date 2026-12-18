@@ -1,0 +1,10 @@
+node_modules/
+.local/
+tmp/
+dist/
+dist-mock/
+.env*
+!.env.example
+test-results/
+playwright-report/
+*.log
